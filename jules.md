@@ -29,7 +29,7 @@ s3
 ### mcp 
 
 #### shadcn
-https://ui.shadcn.com/docs/mcp
+https://www.shadcn-vue.com/docs/mcp
 
 #### figma
 https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#enabling-the-remote-mcp-server
@@ -49,6 +49,10 @@ https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#e
 ## trpc for typesafe API
 
 ## zod
+
+## lib ui
+https://www.shadcn-vue.com/docs/components
+https://inspira-ui.com/docs/en/components/backgrounds/video-text
 
 ## ENV
 defined by NODE_ENV
