@@ -37,8 +37,16 @@ https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#e
 ### agent skills
 
 ### prompt à la product owner
+Remplir TODO.md avec les specs
+
+### utilisation des commits réguliers
+prompt + test de la gen + enelver item de la TODO + git add . + commit
+
+### designer schéma db avant même de commencer le front
 
 ## STACK : better t stack
+
+## front : disable ssr
 
 ## better auth
 
@@ -46,7 +54,7 @@ https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#e
 
 ## migration db on runtime 
 
-## trpc for typesafe API
+## trpc for typesafe API & streaming
 
 ## zod
 
